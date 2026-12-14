@@ -1,0 +1,32 @@
+nome,preco,id_imagem,n_estrelas,categoria
+Livro Emma,90.0,vitrine_livro_1.jpg,5,Livro
+Livro o Herói e o fora da lei,50.0,vitrine_livro_2.jpg,3,Livro
+Caderno escolar azul,20.0,vitrine_material escolar_1.jpg,5,Material Escolar
+Lápis azul,5.0,vitrine_material escolar_2.jpg,1,Material Escolar
+borracha simples,5.0,vitrine_material escolar_3.jpg,5,Material Escolar
+Mochila azul,50.0,vitrine_material escolar_4.jpg,4,Material Escolar
+Mochila azul escolar azul,20.0,vitrine_material escolar_5.jpg,5,Material Escolar
+Régua verde,10.7,vitrine_material escolar_6.jpg,4,Material Escolar
+Fogão de 4 bocas,780.0,vitrine_movel_1.jpg,5,Movel
+Geladeira de grande porte,2675.99,vitrine_movel_2.jpg,5,Movel
+Cama de casal ergonômica,1500.0,vitrine_movel_3.jpg,3,Movel
+Cama de casal,2000.0,vitrine_movel_4.jpg,1,Movel
+Abajur,450.0,vitrine_movel_5.jpg,5,Movel
+Mesa,200.0,vitrine_movel_6.jpg,4,Movel
+Mesa,450.0,vitrine_movel_7.jpg,4,Movel
+Óculos,600.0,vitrine_oculos_1.jpg,3,Ornamento
+Óculos,1325.0,vitrine_oculos_2.jpg,5,Ornamento
+Óculos,500.0,vitrine_oculos_3.jpg,2,Ornamento
+Óculos,700.0,vitrine_oculos_4.jpg,5,Ornamento
+Óculos,1200.0,vitrine_oculos_5.jpg,5,Ornamento
+Óculos,850.0,vitrine_oculos_6.jpg,5,Ornamento
+Óculos,2300.0,vitrine_oculos_7.jpg,3,Ornamento
+Óculos,450.0,vitrine_oculos_8.jpg,4,Ornamento
+Óculos,1366.0,vitrine_oculos_9.jpg,4,Ornamento
+Óculos,720.0,vitrine_oculos_10.jpg,1,Ornamento
+Camisa verde,400.0,vitrine_roupa_1.jpg,2,Roupa
+Camisa coloridas,300.0,vitrine_roupa_2.jpg,1,Roupa
+Pijama,230.0,vitrine_roupa_3.jpg,5,Roupa
+Casaco corporativo,700.0,vitrine_roupa_4.jpg,5,Roupa
+Sobretudo rosa,1020.99,vitrine_roupa_5.jpg,4,Roupa
+Casaco corporativo,899.99,vitrine_roupa_6.jpg,5,Roupa
